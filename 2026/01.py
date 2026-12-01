@@ -5,7 +5,6 @@ sys.path.append('../General')
 from utility import *
 
 
-
 def main():
 
     lines = ints(open_data("01.data"))
@@ -14,11 +13,9 @@ def main():
     print(reduce(operator.mul, [c[0] for c in ids[-3:]]))
 
 
-
-
 if __name__ == "__main__":
     main()
 
 # year 2026
-# solution for 01.01: ?
-# solution for 01.02: ?
+# solution for 01.01: 128108430
+# solution for 01.02: 511511116
